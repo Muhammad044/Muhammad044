@@ -32,7 +32,3 @@ Email: **muhammadbinjavaid4@gmail.com**
 
 LinkedIn:
 https://linkedin.com/in/muhammad-bin-javaid-5bba04308
-
----
-
-### Languages & Tools
