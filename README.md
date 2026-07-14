@@ -1,20 +1,38 @@
-<h1 align="center">Hi , I'm Muhammad Bin Javaid</h1>
-<h3 align="center">Computer vision enthusiast | Aspiring Research Student | Frontend developer | Pakistan</h3>
+<h1 align="center">Muhammad Bin Javaid</h1>
 
-- 🔭 I’m currently working on [Real-time Behavioral Awareness & Fall Detection Systems](https://github.com/Muhammad044/behavior-monitoring-system)
+<h3 align="center">
+Computer Science Undergraduate | Human–Computer Interaction | Creative Computing | Interactive Digital Media
+</h3>
 
-- 👯 I’m looking to collaborate on **Computer Vision projects for Geriatric Care and Society 5.0**
+---
 
-- 💬 Ask me about **YOLOv8, Facial Recognition (ArcFace), Behavior Logic Pipelines, React**
+I am a Computer Science undergraduate at Forman Christian College University (FCCU), Pakistan, with research interests in Human–Computer Interaction (HCI), Creative Computing, Interactive Digital Media, and AI-assisted creative tools.
 
-- 📫 How to reach me **muhammadbinjavaid4@gmail.com**
+My current interests focus on designing human-centered interactive systems that support digital content creation, improve creative workflows, and make emerging technologies more intuitive and accessible. I enjoy building interactive prototypes and exploring how AI can assist—not replace—the creative process.
 
-- ⚡ Fun fact **I'm passionate about using AI to solve real-world safety challenges for aging populations.**
+### Current Projects
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muhammad-bin-javaid-5bba04308" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad-bin-javaid-5bba04308" height="30" width="40" /></a>
-</p>
+- Smart Window — Human–Computer Interaction course project
+- Campus Helper Platform — Runner-Up, Forman Code Fest 2025
+- AI Music Genre Classifier
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+### Research Interests
+
+- Human–Computer Interaction (HCI)
+- Creative Computing
+- Interactive Digital Media
+- AI-assisted Creative Tools
+- UX/UI Design
+- Computer Graphics
+- Interactive Systems
+
+### Contact
+
+Email: **muhammadbinjavaid4@gmail.com**
+
+LinkedIn:
+https://linkedin.com/in/muhammad-bin-javaid-5bba04308
+
+---
+
+### Languages & Tools
