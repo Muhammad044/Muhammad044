@@ -6,7 +6,7 @@ Computer Science Undergraduate | Human–Computer Interaction | Creative Computi
 
 ---
 
-I am a Computer Science undergraduate at Forman Christian College University (FCCU), Pakistan, with research interests in Human–Computer Interaction (HCI), Creative Computing, Interactive Digital Media, and AI-assisted creative tools.
+I am a Computer Science undergraduate at Forman Christian College (A Chartered University), Pakistan, with research interests in Human–Computer Interaction (HCI), Creative Computing, Interactive Digital Media, and AI-assisted creative tools.
 
 My current interests focus on designing human-centered interactive systems that support digital content creation, improve creative workflows, and make emerging technologies more intuitive and accessible. I enjoy building interactive prototypes and exploring how AI can assist—not replace—the creative process.
 
