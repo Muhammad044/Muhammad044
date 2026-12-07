@@ -1,8 +1,8 @@
 # Muhammad Bin Javaid
 
-<h1 align="center">Muhammad Bin Javaid\</h1>
+<h1 align="center">Muhammad Bin Javaid</h1>
 
-<h3 align="center"> Computer Science Undergraduate | Frontend Development | UI/UX Design | Human–Computer Interaction \</h3>
+<h3 align="center"> Computer Science Undergraduate | Frontend Development | UI/UX Design | Human–Computer Interaction</h3>
 
 ---
 
